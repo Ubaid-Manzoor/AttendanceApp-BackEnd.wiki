@@ -1,1 +1,1 @@
-https://www.getpostman.com/collections/96d6db356ae6d7cfa43e
+https://documenter.getpostman.com/preview/10202103-5ee040ce-4091-4a59-862f-0a0cdd260fcd?versionTag=latest&apiName=CURRENT&version=latest&top-bar=ffffff&right-sidebar=303030&highlight=ef5b25
